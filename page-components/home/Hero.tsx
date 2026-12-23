@@ -11,7 +11,7 @@ const stats = [
   { value: "100%", label: "Recommend Rate", icon: <Star size={18} aria-hidden /> },
   { value: "3.3K+", label: "Facebook Followers", icon: <Users size={18} aria-hidden /> },
   { value: "6–1MW+", label: "System Capacities", icon: <Zap size={18} aria-hidden /> },
-  { value: "9+", label: "Completed Projects", icon: <Sun size={18} aria-hidden /> },
+  { value: "90+", label: "Completed Projects Annually", icon: <Sun size={18} aria-hidden /> },
 ];
 
 // Staggered ("tilted") arrangement of the desktop stat cards.
