@@ -70,8 +70,8 @@ export default function About() {
               <span className="text-sm text-fg-muted">Brand Partners</span>
             </div>
             <div>
-              <span className="block font-display text-h2 text-fg tabular-nums">10+</span>
-              <span className="text-sm text-fg-muted">Projects Completed</span>
+              <span className="block font-display text-h2 text-fg tabular-nums">90+</span>
+              <span className="text-sm text-fg-muted">Projects Completed Annually</span>
             </div>
           </div>
         </Card>
